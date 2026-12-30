@@ -1,0 +1,67 @@
+{
+ "_note": "Match stories written from news reports before a gameweek. Key is Home|Away|kick-off date (UTC).",
+ "notes": {
+  "Manchester United|Sunderland|2026-12-30": {
+   "short": "Bottom at Christmas, United are only just out of the drop zone.",
+   "text": [
+    "United were bottom at Christmas. Beating Forest 2-0 lifted them out of the bottom three, and Pochettino is now after back-to-back league wins.",
+    "Sunderland are unbeaten in four league games and have just won 2-0 at Everton. But they haven't won at Old Trafford since May 2014, and Angulo, who scored at Everton, is suspended."
+   ],
+   "src": [
+    [
+     "Sports Mole",
+     "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html"
+    ]
+   ]
+  },
+  "Aston Villa|Liverpool|2026-12-30": {
+   "short": "Villa are unbeaten in 13 league games. Liverpool are wobbling.",
+   "text": [
+    "Villa have won three in a row and are unbeaten in 13 league games.",
+    "Liverpool have dropped nine points in their last six. Kerkez is suspended and Van Dijk is a doubt with a knee problem."
+   ],
+   "src": [
+    [
+     "Sports Mole",
+     "https://www.sportsmole.co.uk/football/aston-villa/top-four-race/preview/aston-villa-vs-liverpool-prediction-team-news-lineups_611993.html"
+    ]
+   ]
+  },
+  "Fulham|Arsenal|2026-12-30": {
+   "short": "Fulham have lost three in a row without scoring, and Arbeloa is under pressure.",
+   "text": [
+    "Fulham are in the bottom three after three straight defeats without a goal. Arbeloa is the bookmakers' favourite to be the next manager sacked.",
+    "Arsenal are unbeaten in six away league games, but four of those were draws. They haven't kept a clean sheet in nine games in all competitions."
+   ],
+   "src": [
+    [
+     "Sports Mole",
+     "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
+    ]
+   ]
+  }
+ },
+ "voices": [
+  {
+   "who": "Arteta",
+   "t": "On ending the away winless run, Odegaard's influence and more minutes for Dowman",
+   "u": "https://arseblog.news/2026/12/arteta-on-away-form-odegaards-influence-and-dowmans-development/",
+   "s": "Arseblog News",
+   "d": "2026-12-29T20:00:00Z"
+  },
+  {
+   "who": "Raya",
+   "t": "\"We gave them that hope\": Raya on the set-piece errors that let Palace back in",
+   "u": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arsenal-gave-palace-hope-because-of-silly-things-says-frustrated-raya-2026-12-28",
+   "s": "beIN Sports",
+   "d": "2026-12-28T12:00:00Z"
+  },
+  {
+   "who": "Hincapié",
+   "t": "On why his new contract was an easy choice",
+   "u": "https://sports.yahoo.com/soccer/articles/ve-treated-well-hincapie-always-103000864.html",
+   "s": "Just Arsenal, on Yahoo",
+   "d": "2026-12-30T10:30:00Z"
+  }
+ ]
+}
