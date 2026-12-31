@@ -39,22 +39,85 @@
      "https://www.sportsmole.co.uk/football/arsenal/preview/fulham-vs-arsenal-prediction-team-news-lineups_611947.html"
     ]
    ]
+  },
+  "Arsenal|Ipswich Town|2027-01-02": {
+   "short": "Top against bottom. Ipswich haven't won in 12 or scored in four.",
+   "text": [
+    "Arsenal start 2027 top, with seven wins and a draw from eight home league games. Saka is listed as due back from his thigh injury on the day of the game.",
+    "Ipswich are bottom, without a win in 12 league games and without a goal in their last four. Chelsea put four past them on Wednesday. Furlong and Palacios are out."
+   ],
+   "src": [
+    [
+     "Squawka",
+     "https://www.squawka.com/us/news/premier-league/match-preview-arsenal-vs-ipswich-town-02-01-27-premier-league/"
+    ],
+    [
+     "Arseblog News",
+     "https://arseblog.news/2026/12/post-fulham-quotes-round-up-arteta-arbeloa-tzolis-raya-upson/"
+    ]
+   ]
+  },
+  "Brighton & Hove Albion|Manchester United|2027-01-02": {
+   "short": "United have two wins on the spin, but none away in the league all season.",
+   "text": [
+    "United have beaten Forest and Sunderland 2-0 to climb away from the bottom three. Both were at home. Away from Old Trafford they have lost five league games in a row and haven't won one all season.",
+    "Brighton are third, unbeaten in six in the league, and have lost only once at home. Mitoma is out. Andrey Santos is suspended for United and Cunha is a doubt."
+   ],
+   "src": [
+    [
+     "WhoScored",
+     "https://www.whoscored.com/matches/1983699/preview/england-premier-league-2026-2027-brighton-manchester-united"
+    ]
+   ]
+  },
+  "Nottingham Forest|Fulham|2027-01-02": {
+   "short": "Fulham have gone ten without a win, and Arbeloa needs one badly.",
+   "text": [
+    "Fulham ended the year in the bottom three after four straight defeats and ten league games without a win. Calvin Bassey says the players are still behind Arbeloa: \"We believe in him and he believes in us.\"",
+    "Forest are six points better off and unbeaten in their last four at home in the league, with wins over City, Chelsea and Everton in that run."
+   ],
+   "src": [
+    [
+     "Goal",
+     "https://www.goal.com/en-ca/news/calvin-bassey-rallies-behind-alvaro-arbeloa-fulham-relegation-zone/blt00c1974d4b3e1142"
+    ]
+   ]
+  },
+  "Chelsea|Newcastle United|2027-01-03": {
+   "short": "Newcastle travel well: four wins in their last five away games.",
+   "text": [
+    "Newcastle have won four of their last five away league games and drew the other. They also won 1-0 here in March. Dan Burn is suspended after his red card against Forest.",
+    "Chelsea have won their last two by a combined 7-1, with Caicedo scoring twice at Ipswich. João Pedro has four goals in those two games, the last one off the bench. But they lost their last home game 2-0 to Villa."
+   ],
+   "src": [
+    [
+     "SoccerNews",
+     "https://www.soccernews.com/prediction-chelsea-vs-newcastle/410897/"
+    ]
+   ]
   }
  },
  "voices": [
   {
    "who": "Arteta",
-   "t": "On ending the away winless run, Odegaard's influence and more minutes for Dowman",
-   "u": "https://arseblog.news/2026/12/arteta-on-away-form-odegaards-influence-and-dowmans-development/",
+   "t": "\"We are going into the new year top of the table again and we go again\"",
+   "u": "https://arseblog.news/2026/12/post-fulham-quotes-round-up-arteta-arbeloa-tzolis-raya-upson/",
    "s": "Arseblog News",
-   "d": "2026-12-29T20:00:00Z"
+   "d": "2026-12-30T22:53:00Z"
+  },
+  {
+   "who": "Tzolis",
+   "t": "On Arsenal's style: winning \"is not about making people happy\"",
+   "u": "https://www.dazn.com/en-US/news/soccer/fulham-vs-arsenal-reaction-premier-league-christos-tzolis/1o3dvq4agbakv1p6isa9xw4xbt",
+   "s": "DAZN",
+   "d": "2026-12-30T22:30:00Z"
   },
   {
    "who": "Raya",
-   "t": "\"We gave them that hope\": Raya on the set-piece errors that let Palace back in",
-   "u": "https://www.beinsports.com/en-us/soccer/premier-league/articles/arsenal-gave-palace-hope-because-of-silly-things-says-frustrated-raya-2026-12-28",
-   "s": "beIN Sports",
-   "d": "2026-12-28T12:00:00Z"
+   "t": "On finding Havertz for the winner at Fulham",
+   "u": "https://arseblog.news/2026/12/post-fulham-quotes-round-up-arteta-arbeloa-tzolis-raya-upson/",
+   "s": "Arseblog News",
+   "d": "2026-12-30T22:53:00Z"
   },
   {
    "who": "Hincapié",
