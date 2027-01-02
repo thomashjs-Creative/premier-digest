@@ -1,4 +1,5 @@
-name: Update and publish
+name: Update data
+# GitHub Pages publishes the main branch by itself after every commit, so this only refreshes the data.
 on:
   push:
     branches: [main]
@@ -7,18 +8,13 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
-  id-token: write
 concurrency:
   group: site
   cancel-in-progress: false
 jobs:
-  site:
+  data:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 10
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - name: Refresh injuries, xG, fantasy and Hayters TV
@@ -31,9 +27,3 @@ jobs:
           git add data.json index.html
           git diff --cached --quiet || (git commit -m "Update data" && git push)
         continue-on-error: true
-      - name: Collect the pages
-        run: mkdir _site && cp index.html data.json manifest.json icon-*.png _site/
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-      - id: deploy
-        uses: actions/deploy-pages@v4
